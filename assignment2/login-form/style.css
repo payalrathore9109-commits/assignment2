@@ -1,0 +1,12 @@
+body {
+    background: lightblue;
+    text-align: center;
+}
+
+.login-box {
+    background: white;
+    padding: 20px;
+    margin: 100px auto;
+    width: 200px;
+    border-radius: 10px;
+}

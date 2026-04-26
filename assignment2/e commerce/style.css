@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: black;
+    color: white;
+}
+
+.navbar input {
+    width: 200px;
+    padding: 5px;
+}
+
+/* Banner */
+.banner {
+    text-align: center;
+    background: orange;
+    padding: 50px;
+}
+
+/* Products */
+.products {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+/* Product Card */
+.card {
+    border: 1px solid black;
+    padding: 15px;
+    width: 150px;
+    text-align: center;
+}
